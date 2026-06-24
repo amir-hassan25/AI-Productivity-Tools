@@ -7,6 +7,7 @@ A list of useful AI tools to boost your productivity.
  - [Scholarcy (AI research paper summarizer and study tool)](https://www.scholarcy.com)
  - [Jenni AI (helps you with academic writing with AI)](https://jenni.ai)
  - [HeyGPT (ChatGPT on steroids)](https://heygpt.chat)
+ - [Remio (local-first AI memory and personal knowledge base for files, webpages, recordings, emails, messages, images, and notes)](https://remio.ai/)
 
 ### 👨‍💻 Programming / Comp. Sci  
  - [Phind (ChatGPT + up to date programming docs)](https://www.phind.com/)
@@ -15,3 +16,4 @@ A list of useful AI tools to boost your productivity.
 
 ### 🌱 Organization / Life 
 - [Quivr 2nd Brain (ChatGPT + personal documents)](https://quivr.app/)
+- [Remio (local-first AI memory and personal knowledge base for focused context retrieval)](https://remio.ai/)
